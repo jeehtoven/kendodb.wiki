@@ -6,6 +6,6 @@ To get involved, share your ideas, and collaborate with us, please review our Li
 
 If you're using Kendo in your company or organization, please email kendo@provindex.com, and we will list you in our wiki, and send you free SWAG!
 
-If you wish to improve Kendo, you can send a message to me on Twitter (@projectkendo), or submit an issue or feature request here. 
+If you wish to improve Kendo, you can send a message to me on Twitter (@projectkendo), or submit an issue or feature request [here](https://github.com/jeehtoven/kendodb/issues). 
 
 Please remember to fork the Kendo wiki!
