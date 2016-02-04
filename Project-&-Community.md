@@ -2,7 +2,7 @@ I want to work with the open source community to deliver Kendo, a powerful datab
 
 **_“This is a new day, a new beginning.” – Ahsoka Tano_**
 
-To get involved, share your ideas, and collaborate with us, head to our Contributing home page.
+To get involved, share your ideas, and collaborate with us, please review our License page.
 
 If you're using Kendo in your company or organization, please email kendo@provindex.com, and we will list you in our wiki, and send you free SWAG!
 
