@@ -6,6 +6,6 @@ Kendo is a database management system. With Kendo, you can:
 * Update data
 * Delete data
 * Insert data into tables
-* Create and alter data
+* Create and alter databases
 * Create, alter, and drop tables
 * Create and drop indexes
